@@ -1,4 +1,4 @@
-# Bare Metal Raspberry Pi Elf Workshop
+# Bare Metal Raspberry Pi 3 Firmware
 This project is for a mechanical elf workshop that we're building. Run the 
 build script to compile the project.
 
